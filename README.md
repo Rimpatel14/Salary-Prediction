@@ -54,7 +54,7 @@ python train.py
 streamlit run app.py
 ```
 
-The app will open at **http://localhost:8501**
+The app will open at **http://localhost:8502**
 
 ## 📊 Features Implemented
 - ✅ Exploratory Data Analysis (EDA) — 6 insightful charts
